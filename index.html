@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>HTML</title>
+  
+  <!-- HTML -->
+  
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="tracker-container">
+ <header>
+   <h1 class="title">Expense Tracker</h1>
+ </header>
+ <main class="stats">
+   <div class="contain flex">
+  <span class="text">Income:</span>
+  <span class="inc"></span>
+  </div>
+  <div class="contain flex">
+  <span class="text">Expense:</span>
+  <span class="exp"></span>
+</div>
+   <div class="contain flex">
+     <span class="text">Balance:</span>
+     <span class="bal"></span>
+   </div>
+    <div class="contain flex">
+   <span class="text">Date:</span>
+   <span class="date"></span>
+ </div>
+ </main>
+ <section class="transact-box">
+   <h2 class="h2">Add Transaction</h2>
+   <input type="text" name="" class="desc" placeholder="Description"/>
+   <input type="number" class="amount" placeholder="Amount    (-for expense)" value="">
+   <button class="add-transact" type="submit">Add Transaction</button>
+ </section>
+ <section class="history-contain">
+   <h2 class="h2">Transaction History</h2>
+   <ul class="ul">
+   </ul>
+ </section>
+ <button class="clr-btn" type="submit" style="display:none">Clear History</button>
+  <script src="main.js"></script>
+  </div>
+</body>
+</html>

@@ -1,0 +1,94 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-size: 15pt;
+    background-color:#7F91E89E ;
+}
+.tracker-container{
+    width: 85%;
+    margin: 80px auto 0 auto;
+    padding: 15px 25px 10px 25px;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 4px 8px 7px #73717196;
+}
+.title{
+    font-family: monospace;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.contain{
+   margin-bottom: 10px; 
+}
+.text{
+    font-size: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.transact-box{
+    margin-top: 15px;
+}
+.h2{
+    margin-bottom: 12px;
+    font-size: 28px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.desc,.amount,.add-transact,.clr-btn{
+    width: 100%;
+    height: 47px;
+    margin-bottom: 8px;
+    padding-left: 15px;
+    outline: none;
+    border-radius: 10px;
+    border: 1px solid #A4A4A4B3;
+    font-size: 18px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.add-transact{
+    background-color: #BCE5FFC7;
+    border:none;
+    color: #3223E8;
+}
+.history-contain{
+    margin-top: 15px;
+}
+.ul{
+  display: flex;  
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+  padding-bottom: 10px;
+}
+.flex{
+   display: flex; 
+   justify-content: space-between;
+   width: 100%;
+}
+.add{
+    color:#22D93E;
+}
+.sub{
+    color:#F02929;
+}
+span{
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+}
+.clr-btn{
+    margin-top: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
