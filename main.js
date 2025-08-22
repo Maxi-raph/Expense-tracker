@@ -11,7 +11,6 @@ let storeList = JSON.parse(localStorage.getItem('lists')) || []
 let income = 0
 let expense = 0
 let balance = 0
-let count = 0
 let transactions = {}
 
 function updateStats(){
