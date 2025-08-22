@@ -18,21 +18,17 @@ function updateStats(){
   if (amt.value < 0) {
     transactions = {"desc":desc.value, "amt":parseInt(amt.value)}
     storeList.push(transactions)
-    balance = storeList.reduce((acc,curr)=>{
-    return acc + curr.amt
-    },0)
     expense += Math.abs(parseInt(amt.value))
-    updateDisplay()
   }
   else {
      transactions = { desc: desc.value, amt: parseInt(amt.value) };
     storeList.push(transactions);
-    balance = storeList.reduce((acc,curr)=>{
-    return acc + curr.amt
-    },0)
     income += parseInt(amt.value)
-    updateDisplay()
   }
+  balance = storeList.reduce((acc, curr) => {
+  return acc + curr.amt
+}, 0)
+updateDisplay()
   localStorage.setItem('lists', JSON.stringify(storeList))
   clrbtn.style.display = 'block'
 }
